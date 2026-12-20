@@ -35,7 +35,7 @@ The main objectives of this project are:
 - Joblib
 - Screamlit
 
-  <h3>🤖4. Machine Learning Model </h3>
+<h3>🤖4. Machine Learning Model </h3>
 
 **Algorithms:**
 - Linear Regression
@@ -130,12 +130,12 @@ An interactive Streamlit application is developed to:
 - Generate electricity consumption predictions.
 - Display the predicted energy consumption in kWh.
 
-<h3>7. 💻 How to Run the Project</h3>
+<h3>💻7. How to Run the Project</h3>
 
 **Step 1: Clone the repository**
 
 ```bash
-git clone https://github.com/your-username/Steel-Industry-Energy-Consumption.git
+https://github.com/Lini124/Steel_Industry_data.git
 ```
 
 **Step 2: Navigate to the project directory**
@@ -155,3 +155,6 @@ pip install -r requirements.txt
 ```bash
 py -m streamlit run app.py
 ```
+<h3>📷8. Application</h3> 
+<img width="518" height="727" alt="image" src="https://github.com/user-attachments/assets/f592cb07-70f8-468f-aff5-2fd5d7ffca61" />
+
