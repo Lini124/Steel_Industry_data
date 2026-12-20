@@ -66,7 +66,7 @@ Steel-Industry-Energy-Consumption/
 │   └── Steel_Industry_Energy_Consumption.ipynb
 │
 └── screenshots/
-    └── output.png
+    └── application_screenshot.png
 ```
 
  <h3>💾5. Dataset </h3>
@@ -147,6 +147,7 @@ cd Steel-Industry-Energy-Consumption
 **Step 3: Install the required dependencies**
 
 ```bash
+
 pip install -r requirements.txt
 ```
 
@@ -157,4 +158,10 @@ py -m streamlit run app.py
 ```
 <h3>📷8. Application</h3> 
 <img width="518" height="727" alt="image" src="https://github.com/user-attachments/assets/f592cb07-70f8-468f-aff5-2fd5d7ffca61" />
+
+<h3>✍️Author</h3>
+
+ **Lini P M**
+ 
+ **GitHub : Lini124**
 
